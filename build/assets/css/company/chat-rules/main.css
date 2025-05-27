@@ -1,0 +1,267 @@
+@font-face {
+  font-family: "Benzin";
+  src: url("../font/Benzin-Semibold.woff2") format("woff2"), url("../font/Benzin-Semibold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../font/Montserrat-Bold.woff2") format("woff2"), url("../font/Montserrat-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../font/Montserrat-Regular.woff2") format("woff2"), url("../font/Montserrat-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+*, ::after, ::before {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Montserrat";
+  line-height: 1.15;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  color: rgb(31, 31, 31);
+  font-size: 10px;
+}
+
+body {
+  margin-top: 9.5rem;
+}
+
+/* если в сайте подключено global.scss из боевого сайта то можно этот
+часть удалить */
+
+/* можно удалить  */
+._wrapper {
+  background: #F1F2F6;
+  overflow-x: hidden;
+}
+._wrapper--grey {
+  background: #E4E4E4;
+}
+._wrapper__inner {
+  max-width: 1600px;
+  margin-left: auto;
+  margin-right: auto;
+  background: #F1F2F6;
+}
+.container {
+  padding-left: 2rem;
+  padding-right: 2rem;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 135.2rem;
+}
+@media (max-width: 1400px) {
+  .container {
+    max-width: 115.2rem;
+  }
+}
+@media (max-width: 1200px) {
+  .container {
+    max-width: 95.2rem;
+  }
+}
+@media (max-width: 1024px) {
+  .container {
+    max-width: 65rem;
+  }
+}
+@media (max-width: 767px) {
+  .container {
+    max-width: 36.8rem;
+  }
+}
+/* конец можно удалить  */
+
+
+h1 {
+  font-family: "Benzin";
+  /*font-weight: 400;*/
+  font-size: 56px;
+  line-height: 120%;
+  text-transform: uppercase;
+  color: #1F1F1F;
+  margin-top: 0;
+  margin-bottom: 72px;
+}
+
+.chatRule {
+  padding-top: 120px;
+  padding-bottom: 124px;
+}
+
+.chatRule__group {
+  padding: 7px 48px;
+  position: relative;
+  margin-bottom: 32px;
+}
+
+.chatRule__info {
+  position: relative;
+  padding-left: 56px;
+  padding-right: 150px;
+}
+
+.chatRule__num {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 160%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  background-color: rgb(255, 255, 255);
+}
+
+.chatRule__subtitle {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 120%;
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.chatRule__txt {
+  font-weight: 400;
+  display: inline-block;
+  width: 100%;
+}
+
+.chatRule__icon {
+  width: 124px;
+  height: 124px;
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+.chatRule__icon img {
+  max-width: 100%;
+}
+
+.chatRule__list {
+  margin-bottom: 0;
+  font-weight: 400;
+  padding-left: 31px;
+  list-style: none;
+}
+.chatRule__list li {
+  margin-bottom: 32px;
+  position: relative;
+}
+.chatRule__list li:before {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: -16px;
+  display: inline-block;
+  width: 3px;
+  height: 3px;
+  border-radius: 3px;
+  background-color: rgb(31, 31, 31);
+}
+.chatRule__list li:last-of-type {
+  margin-bottom: 0;
+}
+
+.chatRule__txt, .chatRule__list {
+  font-size: 20px;
+  line-height: 160%;
+}
+
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 40px;
+  }
+  .chatRule {
+    padding-top: 80px;
+    padding-bottom: 84px;
+  }
+  .chatRule__group {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .chatRule__info {
+    padding-left: 48px;
+    padding-right: 136px;
+  }
+  .chatRule__num {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+    top: -2px;
+  }
+  .chatRule__subtitle {
+    font-size: 24px;
+  }
+  .chatRule__txt, .chatRule__list {
+    font-size: 16px;
+  }
+  .chatRule__list li {
+    margin-bottom: 28px;
+  }
+  .chatRule__list li:before{
+    top: 12px;
+  }
+}
+@media (max-width: 767px) {
+  h1 {
+    font-size: 24px;
+    margin-bottom: 51px;
+  }
+  .chatRule {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+  .chatRule .container {
+    max-width: 40rem;
+  }
+  .chatRule__info {
+    padding-left: 26px;
+    padding-right: 95px;
+  }
+  .chatRule__num {
+    width: 18px;
+    height: 18px;
+    font-size: 10px;
+    top: 0px;
+  }
+  .chatRule__subtitle {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  .chatRule__txt, .chatRule__list {
+    font-size: 12px;
+    width: calc(100% + 26px);
+    margin-left: -26px;
+  }
+  .chatRule__list {
+    padding-left: 26px;
+  }
+  .chatRule__list li {
+    margin-bottom: 20px;
+  }
+  .chatRule__list li:before{
+    top: 8px;
+  }
+  .chatRule__icon {
+    width: 92px;
+    height: 92px;
+  }
+}

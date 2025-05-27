@@ -1,0 +1,12 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M34.3301 50.5448L56.1193 37.9647M61.3777 47.0725L39.5885 59.6525M67.0139 31.6746L74.7014 27.2479C75.4187 26.8348 76.3351 27.0809 76.7489 27.7978L80.5074 34.3075C80.9219 35.0256 80.6753 35.9437 79.9568 36.3574L72.2723 40.7825" stroke="#1F1F1F" stroke-width="5"/>
+<mask id="path-2-inside-1_206_2713" fill="white">
+<rect x="10.9419" y="43.8352" width="20.56" height="46" rx="4" transform="rotate(-30 10.9419 43.8352)"/>
+</mask>
+<rect x="10.9419" y="43.8352" width="20.56" height="46" rx="4" transform="rotate(-30 10.9419 43.8352)" stroke="#1F1F1F" stroke-width="10" mask="url(#path-2-inside-1_206_2713)"/>
+<mask id="path-3-inside-2_206_2713" fill="white">
+<rect x="85.0972" y="54.1379" width="20.5613" height="46" rx="4" transform="rotate(150 85.0972 54.1379)"/>
+</mask>
+<rect x="85.0972" y="54.1379" width="20.5613" height="46" rx="4" transform="rotate(150 85.0972 54.1379)" stroke="#1F1F1F" stroke-width="10" mask="url(#path-3-inside-2_206_2713)"/>
+<path d="M28.2441 66.1179L20.5567 70.5447C19.8393 70.9578 18.923 70.7117 18.5091 69.9948L14.7507 63.485C14.3361 62.767 14.5827 61.8489 15.3012 61.4351L22.9857 57.0101" stroke="#1F1F1F" stroke-width="5"/>
+</svg>

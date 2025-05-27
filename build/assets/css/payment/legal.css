@@ -1,0 +1,152 @@
+.legal-person-success {
+padding-top: 80px;
+padding-bottom: 80px;
+}
+.legal-person-success .section__title {
+margin-bottom: 40px;
+width: 100%;
+display: inline-block;
+}
+.legal-person-success .legal__person-info{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.legal-person-success .legal__person-subtitle{
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 160%;
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 40px;
+}
+.legal-person-success .legal__person-info-item{
+    max-width: 338px;
+    width: 100%;
+    background-color: #F1F2F6;
+    border-radius: 32px;
+    padding: 30px 32px;
+    margin-right: 24px;
+    min-height: 224px;
+}
+.legal-person-success .info__box{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.legal-person-success .info__box p{
+    margin-top: 0;
+}
+.legal-person-success .info__link {
+    display: inline-block;
+    width: 100%;
+    padding: 10px 32px;
+    background: #E3E4EF;
+    border-radius: 16px;
+    text-align: center;
+    font-size: 16px;
+    color: #1F1F1F;
+    font-weight: 500;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.legal-person-success .info__link:hover{
+    background-color: #E9EAF2;
+}
+.legal-person-success .social__box{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 120%;
+    color: #1F1F1F;
+}
+.legal-person-success .social__box p {
+    margin: 4px 0px;
+}
+.legal-person-success .social__box p a{
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 120%;
+    text-decoration: none;
+    color: #4B47EF;
+}
+.legal-person-success .social__box .single__social{
+    margin: 4px 0;
+    display: inline-block;
+    width: 100%;
+}
+.legal-person-success ._container-xl{
+    position: relative;
+}
+.legal-person-success .img__box{
+    position: absolute;
+    bottom: -80px;
+    right: 0;
+    max-width: 275px;
+}
+.legal-person-success .img__box img{
+    max-width: 100%;
+}
+@media (max-width: 1200px) {
+    .legal-person-success .legal__person-info{
+        max-width: 636px;
+    }
+    .legal-person-success .legal__person-info-item{
+        max-width: 306px;
+    }
+    .legal-person-success .legal__person-info-item:last-of-type{
+        margin-right: 0;
+    }
+    .legal-person-success .img__box{
+        right: -30px;
+    }
+}
+@media (max-width: 1024px) {
+    .legal-person-success {
+        padding-top: 48px;
+        padding-bottom: 56px;
+    }
+    .legal-person-success .legal__person-info-item{
+        max-width: 322px;
+        margin-right: 0;
+        margin-bottom: 16px;
+    }
+    .legal-person-success .legal__person-info-item:last-of-type{
+        margin-bottom: 0;
+    }
+    .legal-person-success .img__box {
+        position: absolute;
+        bottom: -56px;
+        max-width: 241px;
+        right: -20px;
+    }
+}
+@media (max-width: 767px) {
+    .legal-person-success{
+        padding-bottom: 0;
+    }
+    .legal-person-success .section__title {
+        margin-bottom: 32px;
+    }
+    .legal-person-success .legal__person-subtitle{
+        margin-bottom: 32px;
+        font-size: 16px;
+    }
+    .legal-person-success .legal__person-info-item{
+        max-width: 100%;
+        min-height: 157px;
+        padding: 24px 24px 22px;
+        border-radius: 32px;
+    }
+    .legal-person-success .img__box{
+        margin-top: 60px;
+        position: relative;
+        bottom: 0;
+        max-width: 241px;
+        margin-left: auto;
+        margin-right: auto;
+        right: 0;
+    }
+}
